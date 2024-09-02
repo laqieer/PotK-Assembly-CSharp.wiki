@@ -1,0 +1,2 @@
+- DLLs location: `assets\bin\Data\Managed\`
+- Decomp tool: [dotPeek](https://www.jetbrains.com/decompiler/)
